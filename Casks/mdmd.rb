@@ -1,6 +1,6 @@
 cask "mdmd" do
-  version "1.9.3"
-  sha256 "6e81264922edc4d0c655f63c9364cbef25476660c025d5878f52c3805f546f6d"
+  version "1.9.4"
+  sha256 "80eb22777a6b9d9f851c1f43db7be000b52f68490030a893ae491f75984b26fa"
 
   url "https://www.mdmd.app/api/download?src=brew&v=#{version}"
   name "mdMD"
